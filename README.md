@@ -52,6 +52,15 @@ All the styling is in `src/style.css` and that's it. No Tailwind, no SCSS, just 
 
 ## How to run
 
-Just open `index.html` in your browser or run it with a local server. That's really all there is to it.
+You can either:
 
-## or use npm run install and then npm run dev if you have node installed
+1. Just open `index.html` directly in your browser
+2. Or if you have Node installed, run:
+   ```
+   npm install
+   npm run dev
+   ```
+
+## View it live
+
+You can check out the live version here: https://cursor-landing-page-kappa.vercel.app
